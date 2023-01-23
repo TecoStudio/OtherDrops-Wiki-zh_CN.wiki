@@ -1,5 +1,6 @@
 ![](https://i.imgur.com/VqAub2V.png)
 ![](https://i.imgur.com/HuFKHJR.png?1)
-* Do you enjoy using OtherDrops? [Click here to leave a rating](https://www.spigotmc.org/resources/51793/rate?rating=5)!
-* If you really like this plugin, please drop a review (hopefully 5 stars 😉). If you appreciated my help on a question, also consider rating the plugin! I code for free; I don't ask for money, I don't ask for donations, and I sure as heck don't get paid to develop OtherDrops. I do it to help others, and when I am recognized for that help, it means everything.
-* Unfortunately, things can't always be positive. However, the reviews section is meant for actual reviews- not to degrade the plugin, make a feature request, or get help. Please don't leave negative reviews on amazing plugins in an attempt to get the authors' attention! Believe me, we pay attention to every ticket, every issue, every discussion comment, etc. Leaving bad reviews to "get our attention" just makes us less likely to help. If you need help, check the Contact Me section- visit our GitHub issues page, join our Discord Server, or leave a comment on the Discussions page! 
+
+* 喜欢使用 OtherDrops 吗？ [[点我留下你的评分吧](https://www.spigotmc.org/resources/51793/rate?rating=5)](https://www.spigotmc.org/resources/51793/rate?rating=5)！
+* 如果你真的喜欢这个插件，请留下你的评论(希望是5颗星的评分😉)。如果你感谢我在某个问题上给你带来帮助，也可以考虑对这个插件进行评级！我做这个是免费的；我不需要钱，也不需要捐款，我也不会因为开发了 OtherDrops 而获得报酬。我做这个是为了帮助别人，当我的帮助得到他人认可时，这就意味着一切是有意义的。
+* 不幸运的是，事情不可能总是积极的，然而，我原先想着的是评论那部分是用于真实的评论——而不是降级插件、提出新特性开发的请求或寻求帮助，请不要为了吸引作者的注意而在这令人惊叹的插件上留下负面评论！相信我们，我们会关注每一张票、每一个问题、每一个讨论评论等等。留下差评来“吸引我们的注意”只会让我们不太可能提供帮助。如果您确实需要帮助，请查看“联系我”部分——访问我们的 GitHub issue 页面，加入我们的Discord服务器，或在讨论页面上留下评论！
